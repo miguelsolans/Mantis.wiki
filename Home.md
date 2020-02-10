@@ -1,0 +1,1 @@
+O projeto de Laboratório de Engenharia Informática consiste em desenvolver uma aplicação para gerir os processos de equivalencias de alunos provenientes de outros cursos, entre a UM ou faculdades externas.
