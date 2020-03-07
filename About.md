@@ -1,1 +1,9 @@
-https://github.com/jcramalho/Equivalencias
+## Servidores
+A solução apresentada possui dois servidores com papeis distintos. A principal razão de separar as diferentes entidades intervenientes, com papeis distintos, em diferentes servidores, resolve problemas de escabilidade e performance para além de permitir organizar o código de forma a que futuramente o Software seja tolerante a modificações de forma mais eficiente.
+
+[IMAGEM DA ARQUITETURA]
+
+### Backend: Servidor da API de Dados
+O Servidor de Dados apresenta uma interface REST com diferentes rotas e métodos para controlar e aceder aos dados que se encontram armazenados num sistema de base de dados NoSQL, em MongoDB. Este acesso é efetuado recorrendo à framework [Mongoose](https://mongoosejs.com/), o qual nos permite definir a lógica dos dados e efetuar validação dos mesmos.
+
+### Frontend: Servidor Cliente em VueJS
