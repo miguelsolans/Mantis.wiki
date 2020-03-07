@@ -1,1 +1,2 @@
 O projeto de Laboratório de Engenharia Informática consiste em desenvolver uma aplicação para gerir os processos de equivalencias de alunos provenientes de outros cursos, entre a UM ou faculdades externas.
+Dentro desta Wiki encontra-se toda a documentação referente ao projeto, desde arquitetura do sistema, especificação de rotas da API de dados e mesmo instruções como a aplicação apresentada ao cliente funciona.
