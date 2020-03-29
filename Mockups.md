@@ -1,5 +1,7 @@
 ## Estrutura Wireframe
 
-![Login](https://raw.githubusercontent.com/miguelsolans/Equivalencias/master/assets/images/mockups/Login.png?token=ABKOV2GDJKBS3Z4OAOK5X5S6NVGVC)
+![Login](https://github.com/miguelsolans/Equivalencias/blob/master/assets/images/mockups/Login.png?raw=true)
 
-![Lista de Processos](https://raw.githubusercontent.com/miguelsolans/Equivalencias/master/assets/images/mockups/Login.png?token=ABKOV2GDJKBS3Z4OAOK5X5S6NVGVC)
+![Homepage](https://github.com/miguelsolans/Equivalencias/blob/master/assets/images/mockups/Homepage.png)
+
+![Gerir Processo](https://github.com/miguelsolans/Equivalencias/blob/master/assets/images/mockups/Gerir%20Processo.png)
