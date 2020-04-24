@@ -1,7 +1,44 @@
-## Processos
-* [/user](http://localhost:3030/processo): Interface REST de Processos
+## User
+* [/user](http://localhost:3030/user): Interface REST de Utilizadores
+##### GET / 
 
-### GET / 
+##### POST /login
+Autenticação no Servidor de Dados. Retorna token para acesso a informação sensível
+<table>
+<tr>
+<td align="top"><b>username</b><br><i>required</i></td>
+<td>Username registado na plataforma<br><br><i>Exemplo: miguelsolans</i></td>
+</tr>
+<tr>
+<td align="top"><b>password</b><br><i>required</i></td>
+<td>Password do usuário<br><br><i>Exemplo: IAmForgetful</i></td>
+</tr>
+</table>
+
+* **200**: Sucesso
+```
+{
+   "title": "Success!",
+   "message": "User logged on successfully",
+   "token": "TOKEN.FOR.AUTHENTICATION",
+   "user": {
+      "username": "miguelsolans",
+      "fullName": "Carlos Miguel Rebelo Solans" 
+   }
+}
+```
+* **401**: Erro, username ou password inválidos 
+```
+{
+   "title": "Error",
+   "message": "Error message",
+}
+```
+
+## Processos
+* [/processo](http://localhost:3030/processo): Interface REST de Processos
+
+##### 🔒 GET / 
 Lista de processos registados na base de dados
 
 <table>
@@ -11,15 +48,102 @@ Lista de processos registados na base de dados
 </tr>
 </table>
 
-### POST / 
+##### 🔒 GET /:id/processes
+Lista de equivalencias de um aluno 
 
-### DELETE / 
+##### 🔒 POST /
+Registar um aluno na plataforma
+
+<table>
+<tr>
+	<td align="top"><b>processo</b><br><i>required</i></td>
+	<td>Identificador do Processo<br><br><i>Exemplo: INT-SAUM_2020_13253</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>idAluno</b><br><i>required</i></td>
+	<td>Identificador do Aluno<br><br><i>Exemplo: PG41841</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>nomeAluno</b><br><i>required</i></td>
+	<td>Nome do aluno<br><br><i>Exemplo: Carlos Miguel Rebelo Solans</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>instProv</b><br><i>required</i></td>
+	<td>Instituição Proveniente<br><br><i>Exemplo: Instituto Politécnico do Cávado e do Ave</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>cursoProv</b><br><i>required</i></td>
+	<td>Curso Proveniente<br><br><i>Exemplo: Licenciatura em Engenharia de Sistemas Informáticos</i></td>
+</tr>
+
+</table>
+
+##### 🔒 PUT /:id 
+Adicionar uma equivalencia a um processo com identificador :id 
+
+<table>
+<tr>
+	<td align="top"><b>semUcEquiv</b><br><i>required</i></td>
+	<td>Semestre da UC equivalente<br><br><i>Exemplo: 1º semestre</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>anoUcEquiv</b><br><i>required</i></td>
+	<td>Ano letivo da UC equivalente<br><br><i>Exemplo: 2019/2020</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>ucEquiv</b><br><i>required</i></td>
+	<td>UC que será dada equivalencia<br><br><i>Exemplo: Desenvolvimento de Aplicações Web</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>percent</b><br><i>required</i></td>
+	<td>Percentil</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>nota</b><br><i>required</i></td>
+	<td>Nota de 0 a 20<br><br><i>Exemplo: 19</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>ects</b><br><i>required</i></td>
+	<td>Numero de ECTs<br><br><i>Exemplo: 6</i></td>
+</tr>
+
+<tr>
+	<td align="top"><b>ucRealizada</b><br><i>required</i></td>
+	<td>UC que foi realizada que dará a equivalencia<br><br><i>Exemplo: Multimédia e Desenvolvimento Web</i></td>
+</tr>
+
+</table>
+
+##### 🔒 POST /:id/generate
+Gerar PDF com a lista de equivalencias de um aluno
+
+##### 🔒 DELETE /:id
+Eliminar um processo da base de dados pelo seu identificador
 
 ## Universidades
 * [/user](http://localhost:3030/universidade): Interface REST de Universidades
+##### 🔒 GET /
+Lista de universidades registadas no sistema
 
-## User
-* [/user](http://localhost:3030/user): Interface REST de Utilizadores
-### GET / 
-
-### POST / 
+```
+{
+   "codInstit": 1234,
+   "nomeInstit": "Instituto Politécnico do Cávado e do Ave",
+   "cursos": [
+      {
+         "codCurso": 789,
+         "grau": "Licenciatura",
+         "nomeCurso": "Licenciatura em Engenharia de Sistemas Informáticos"
+      }
+   ]
+}
+```
