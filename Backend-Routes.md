@@ -41,6 +41,18 @@ Autenticação no Servidor de Dados. Retorna token para acesso a informação se
 ##### 🔒 GET / 
 Lista de processos registados na base de dados
 
+```
+{
+   _id: "13253",
+   processo: "13253",
+   initiatedBy: "miguelsolans
+   idAluno: "PG41841",
+   nomeAluno: "Carlos Miguel Rebelo Solans",
+   instProv: "Instituto Politécnico do Cávado e do Ave",
+   cursoProv: "Licenciatura em Engenharia de Sistemas Informáticos",
+   data: 2020-04-24T22:34:00.794Z
+}
+```
 <table>
 <tr>
 <td valign="top"><b>year</b><br><i>optional</i></td>
