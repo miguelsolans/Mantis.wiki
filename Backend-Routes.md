@@ -61,7 +61,7 @@ Lista de processos registados na base de dados
 </table>
 
 ##### 🔒 GET /:id/processes
-Lista de equivalencias de um aluno 
+Lista de equivalências de um aluno 
 
 ##### 🔒 POST /
 Registar um aluno na plataforma
@@ -125,7 +125,7 @@ Adicionar uma equivalencia a um processo com identificador :id
 
 <tr>
 	<td align="top"><b>ects</b><br><i>required</i></td>
-	<td>Numero de ECTs<br><br><i>Exemplo: 6</i></td>
+	<td>Numero de ECTS<br><br><i>Exemplo: 6</i></td>
 </tr>
 
 <tr>
@@ -136,7 +136,7 @@ Adicionar uma equivalencia a um processo com identificador :id
 </table>
 
 ##### 🔒 POST /:id/generate
-Gerar PDF com a lista de equivalencias de um aluno
+Gerar PDF com a lista de equivalências de um aluno
 
 ##### 🔒 DELETE /:id
 Eliminar um processo da base de dados pelo seu identificador
