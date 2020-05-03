@@ -138,6 +138,20 @@ Adicionar uma equivalencia a um processo com identificador :id
 ##### 🔒 POST /:id/generate
 Gerar PDF com a lista de equivalências de um aluno
 
+##### 🔒 GET /:id/file/:filename
+Obter ficheiro de equivalencias
+
+<table>
+<tr>
+<td valign="top"><b>id</b><br><i>required</i></td>
+<td>Identificador do processo<br><br><i>Exemplo: 13253</i></td>
+</tr>
+<tr>
+<td valign="top"><b>filname</b><br><i>required</i></td>
+<td>Nome do ficheiro PDF<br><br><i>Exemplo: 1588543303429</i></td>
+</tr>
+</table>
+
 ##### 🔒 DELETE /:id
 Eliminar um processo da base de dados pelo seu identificador
 
