@@ -173,3 +173,17 @@ Lista de universidades registadas no sistema
    ]
 }
 ```
+<table>
+<tr>
+<td valign="top"><b>university</b><br><i>optional</i></td>
+<td>Retorna os nomes dos cursos da universiade<br><br><i>Exemplo: Universidade do Minho</i></td>
+</tr>
+<tr>
+<td valign="top"><b>course</b><br><i>optional (university required))</i></td>
+<td>Retorna o nome das UC registadas de um Curso<br><br><i>Exemplo: Engenharia e Gestão Industrial (MI)</i></td>
+</tr>
+<tr>
+<td valign="top"><b>course</b><br><i>optional (university required, course required))</i></td>
+<td>Retorna Equivalencias dada a uma determinada UC<br><br><i>Exemplo: Laboratórios de Informática II</i></td>
+</tr>
+</table>
