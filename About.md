@@ -16,4 +16,16 @@ Os endpoints da API de dados deste sistema encontram-se documentos na página [B
 De forma a desenvolver uma aplicação Cliente para comunicar com a Interface REST, foi desenvolvido em VueJS, recorrendo a uma framework de componentes de estilo materializado designado por Vuetify. Para além disto, foram utilizadas tecnologias como VueJS Router, para lidar com diferentes páginas, e Vuex para armazenamento de dados importantes, como o token da autenticação do utilizador e outras informações que possam ser necessárias.
 
 ## Sistema Orquestrado
-O deployment desta aplicação pode ser facilmente efetuado recorrendo a containers de Docker. É, por tanto, um Sistema Orquestrado, baseado em Kubernetes, em cada cada serviço corre num container sub-dividido por vários containers de imagens (stack VueJS, NodeJS e MongoDB)
+O deployment desta aplicação pode ser facilmente efetuado recorrendo a containers através do Docker. É, por tanto, um Sistema Orquestrado, baseado em Kubernetes, em cada cada serviço corre num host sub-dividido por vários containers de imagens (stack VueJS, NodeJS e MongoDB)
+
+### Deploy do Sistema
+Para executar todo o sistema, basta fazer clone do repositório, navegar pelo terminal até à raíz, onde se deve encontrar um ficheiro YAML, designado por `docker-compose.yml`, que mapeia todos os micro-serviços compostos pela solução. De seguida, executa-se um dos seguintes comandos: 
+
+1. Correr a aplicação na janela do terminal
+```
+$ docker-compose up 
+```
+2. Correr como um serviço background
+```
+$ docker-compose up -d
+```
