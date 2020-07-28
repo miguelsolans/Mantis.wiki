@@ -1,6 +1,6 @@
 * [[Home]]
 * [[About]]
 * [[Mockups]]
-* [[Modelo de Dados]]
+* [[Data Model]]
 * [[Libraries]]
 * [[Backend Routes]]
